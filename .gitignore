@@ -1,0 +1,29 @@
+# macOS and SwiftPM
+.DS_Store
+.build/
+.swiftpm/
+/build/
+xcuserdata/
+
+# .NET and Windows packaging
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+/Windows/dist/
+/Windows/publish/
+
+# Local configuration, credentials and mail data
+.env
+.env.*
+!.env.example
+client_secret*.json
+secrets.dat
+*.p12
+*.pfx
+*.key
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+*.log

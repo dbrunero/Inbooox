@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Inbooox.App/Inbooox.App.csproj" />
+    <Project Path="src/Inbooox.Core/Inbooox.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Inbooox.Core.Tests/Inbooox.Core.Tests.csproj" />
+  </Folder>
+</Solution>
